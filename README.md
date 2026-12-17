@@ -6,7 +6,7 @@ I build native Rust mods and small Android apps, and contribute to things I like
 - [Horizon](https://github.com/horizon-rust/horizon): Minecraft in Rust, stable release.
 - [TeleDrive](https://github.com/Mahmud0808/TeleDrive): a Telegram-backed file drive
 
-Find me at [skyeslav.my.id](https://skyeslav.my.id).
+Find me at [skyeslav.my.id](https://skyeslav.my.id) and [skyeslav.web.id](https://skyeslav.web.id).
 
 ## Mods
 
